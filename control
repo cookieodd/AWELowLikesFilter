@@ -1,0 +1,9 @@
+Package: com.cookieodd.awelowlikesfilter
+Name: AWELowLikesFilter
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 抖音低赞过滤插件 - 过滤低赞评论
+Maintainer: @cookieodd
+Author: @cookieodd
+Section: Tweaks
+Depends: mobilesubstrate
